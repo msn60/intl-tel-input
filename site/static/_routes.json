@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "include": [
+    "/",
+    "/playground",
+    "/docs/*",
+    "/examples/*"
+  ],
+  "exclude": [
+    "/examples/js/*"
+  ]
+}

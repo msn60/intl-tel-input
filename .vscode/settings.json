@@ -1,9 +1,8 @@
 {
-    "editor.defaultFormatter": "rvest.vs-code-prettier-eslint",
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.formatOnPaste": false, //* required
     "editor.formatOnType": false, //* required
     "editor.formatOnSaveMode": "file", //* required to format on save
-    "vs-code-prettier-eslint.prettierLast": false, //* set as "true" to run 'prettier' last not first
     "typescript.tsdk": "node_modules/typescript/lib",
     "files.associations": {
       "LICENSE": "text",
@@ -16,45 +15,12 @@
       "ol-prefix": false,
       "no-inline-html": false,
     },
-    "cSpell.language": "en-GB",
-    "cSpell.enabledLanguageIds": [
-      "asciidoc",
-      "c",
-      "cpp",
-      "csharp",
-      "css",
-      "dotenv",
-      "go",
-      "handlebars",
-      "html",
-      "ignore",
-      "jade",
-      "java",
-      "javascript",
-      "javascriptreact",
-      "json",
-      "jsonc",
-      "latex",
-      "less",
-      "markdown",
-      "php",
-      "plaintext",
-      "pug",
-      "python",
-      "restructuredtext",
-      "rust",
-      "scala",
-      "scss",
-      "text",
-      "typescript",
-      "typescriptreact",
-      "yaml",
-      "yml",
-      "COBOL",
-      "ACUCOBOL"
-    ],
     "files.trimTrailingWhitespace": true,
     "[markdown]": {
       "files.trimTrailingWhitespace": false
-    }
+    },
+    "[javascript]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "angular.enable-strict-mode-prompt": false
 }
